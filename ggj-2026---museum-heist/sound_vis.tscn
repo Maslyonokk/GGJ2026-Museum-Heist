@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c3h0m7fttbp5"]
+
+[ext_resource type="Texture2D" uid="uid://2etjt27emv22" path="res://Assets/sound_circle.png" id="1_2vmpm"]
+
+[node name="Sprite2D" type="Sprite2D" unique_id=1635435226]
+texture = ExtResource("1_2vmpm")

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://imt5p20owe8o"]
+
+[ext_resource type="Script" uid="uid://dgffopcnekocq" path="res://guard.gd" id="1_aoykg"]
+[ext_resource type="Texture2D" uid="uid://cp26atgrgfgus" path="res://Assets/guard.png" id="1_opr0s"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_30cdx"]
+size = Vector2(38, 62)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=122414316]
+script = ExtResource("1_aoykg")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=658437992]
+texture = ExtResource("1_opr0s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1633868469]
+position = Vector2(-1, 1)
+shape = SubResource("RectangleShape2D_30cdx")

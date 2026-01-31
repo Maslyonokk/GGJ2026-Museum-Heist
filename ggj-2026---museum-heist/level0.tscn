@@ -1,0 +1,324 @@
+[gd_scene format=4 uid="uid://bmxk38xdwb11t"]
+
+[ext_resource type="Script" uid="uid://d0ek4rphik5p6" path="res://level_0.gd" id="1_vhh4d"]
+[ext_resource type="Texture2D" uid="uid://drjjyioayvalj" path="res://Assets/tile.png" id="2_f02tp"]
+[ext_resource type="PackedScene" uid="uid://cfb6mgyika31v" path="res://robber.tscn" id="2_vhh4d"]
+[ext_resource type="Texture2D" uid="uid://byl2cajpop31a" path="res://Assets/wall.png" id="3_vxl8l"]
+[ext_resource type="PackedScene" uid="uid://dxljvlo38vqwy" path="res://ui.tscn" id="4_tgtrw"]
+[ext_resource type="Texture2D" uid="uid://d0ukmhlk4cqlb" path="res://Assets/windowwall.png" id="4_xwjtr"]
+[ext_resource type="Texture2D" uid="uid://cvbs3nyfp3yno" path="res://speaker.png" id="5_f02tp"]
+[ext_resource type="PackedScene" uid="uid://imt5p20owe8o" path="res://guard.tscn" id="8_xwjtr"]
+[ext_resource type="PackedScene" uid="uid://bexio4fgyakna" path="res://flashlight.tscn" id="9_0i0an"]
+[ext_resource type="Script" uid="uid://dnmyjam7heubn" path="res://point.gd" id="10_o4xkr"]
+[ext_resource type="Texture2D" uid="uid://io1yqlyuhfii" path="res://ui_button.png" id="11_ync5r"]
+[ext_resource type="Texture2D" uid="uid://dm2x1iu1g6aoo" path="res://Assets/emitter.png" id="12_22tiy"]
+[ext_resource type="Texture2D" uid="uid://6yb3wn1g2kx2" path="res://Assets/laser.png" id="13_agtwy"]
+[ext_resource type="Texture2D" uid="uid://dwe6xe8vyxpt3" path="res://Assets/electricalbox.png" id="14_ev4ha"]
+[ext_resource type="Texture2D" uid="uid://ddwctste4d30o" path="res://Assets/glass.png" id="15_fpffr"]
+[ext_resource type="Texture2D" uid="uid://c7fumpcm00thl" path="res://Assets/icon.png" id="15_isful"]
+[ext_resource type="PackedScene" uid="uid://c2r4bku560mdt" path="res://window.tscn" id="17_fpffr"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_f02tp"]
+texture = ExtResource("2_f02tp")
+0:0/size_in_atlas = Vector2i(4, 4)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0i0an"]
+texture = ExtResource("3_vxl8l")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_o4xkr"]
+texture = ExtResource("4_xwjtr")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_04g2k"]
+tile_size = Vector2i(64, 64)
+sources/1 = SubResource("TileSetAtlasSource_f02tp")
+sources/2 = SubResource("TileSetAtlasSource_0i0an")
+sources/3 = SubResource("TileSetAtlasSource_o4xkr")
+
+[sub_resource type="Curve2D" id="Curve2D_tgtrw"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 151, 210, 0, 0, 0, 0, 587, 207, 0, 0, 0, 0, 588, 126, 0, 0, 0, 0, 602, 201, 0, 0, 0, 0, 833, 190, 0, 0, 0, 0, 865, 149, 0, 0, 0, 0, 903, 152, 0, 0, 0, 0, 925, 176)
+}
+point_count = 8
+
+[sub_resource type="Curve2D" id="Curve2D_xwjtr"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 792, 287, 0, 0, 0, 0, 814, 305, 0, 0, 0, 0, 815, 414, 0, 0, 0, 0, 677, 414, 0, 0, 0, 0, 262, 414, 0, 0, 0, 0, 233, 376, 0, 0, 0, 0, 234, 319, 0, 0, 0, 0, 236, 314, 0, 0, 0, 0, 306, 279, 0, 0, 0, 0, 673, 273, 0, 0, 0, 0, 763, 272, 0, 0, 0, 0, 792, 287)
+}
+point_count = 12
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ev4ha"]
+size = Vector2(20, 320)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fpffr"]
+size = Vector2(74, 80)
+
+[sub_resource type="LabelSettings" id="LabelSettings_isful"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_fpffr"]
+font_size = 32
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_isful"]
+atlas = ExtResource("15_fpffr")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fpffr"]
+atlas = ExtResource("15_fpffr")
+region = Rect2(0, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vqwgl"]
+atlas = ExtResource("15_fpffr")
+region = Rect2(0, 128, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jie2m"]
+atlas = ExtResource("15_fpffr")
+region = Rect2(0, 192, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_65h7p"]
+atlas = ExtResource("15_fpffr")
+region = Rect2(0, 256, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5fe57"]
+atlas = ExtResource("15_fpffr")
+region = Rect2(0, 320, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_57t8h"]
+atlas = ExtResource("15_fpffr")
+region = Rect2(0, 384, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_no4c2"]
+atlas = ExtResource("15_fpffr")
+region = Rect2(0, 448, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_evib2"]
+atlas = ExtResource("15_fpffr")
+region = Rect2(0, 512, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cg7th"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_isful")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fpffr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vqwgl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jie2m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_65h7p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5fe57")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_57t8h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_no4c2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_evib2")
+}],
+"loop": false,
+"name": &"break",
+"speed": 15.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vqwgl"]
+radius = 52.009613
+
+[node name="Node2D" type="Node2D" unique_id=390334496]
+script = ExtResource("1_vhh4d")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1208859706]
+tile_map_data = PackedByteArray("AAAAAAIAAQAAAAAAAAAAAAMAAQAAAAAAAAAAAAQAAQAAAAAAAAAAAAUAAQAAAAAAAAABAAUAAQAAAAAAAAABAAYAAQAAAAAAAAAAAAYAAQAAAAAAAAACAAYAAQAAAAAAAAADAAYAAQAAAAAAAAAEAAYAAQAAAAAAAAAFAAYAAQAAAAAAAAAGAAYAAQAAAAAAAAAHAAYAAQAAAAAAAAAIAAYAAQAAAAAAAAAJAAYAAQAAAAAAAAAKAAYAAQAAAAAAAAALAAYAAQAAAAAAAAAMAAYAAQAAAAAAAAANAAYAAQAAAAAAAAAOAAYAAQAAAAAAAAAPAAYAAQAAAAAAAAAQAAYAAQAAAAAAAAARAAYAAQAAAAAAAAARAAUAAQAAAAAAAAAQAAUAAQAAAAAAAAAPAAUAAQAAAAAAAAAOAAUAAQAAAAAAAAANAAUAAQAAAAAAAAAMAAUAAQAAAAAAAAALAAUAAQAAAAAAAAAKAAUAAQAAAAAAAAAJAAUAAQAAAAAAAAAIAAUAAQAAAAAAAAAHAAUAAQAAAAAAAAAGAAUAAQAAAAAAAAAFAAUAAQAAAAAAAAAEAAUAAQAAAAAAAAADAAUAAQAAAAAAAAACAAUAAQAAAAAAAAACAAQAAQAAAAAAAAADAAQAAQAAAAAAAAAEAAQAAQAAAAAAAAAFAAQAAQAAAAAAAAAGAAQAAQAAAAAAAAAHAAQAAQAAAAAAAAAIAAQAAQAAAAAAAAAJAAQAAQAAAAAAAAAKAAQAAQAAAAAAAAALAAQAAQAAAAAAAAAMAAQAAQAAAAAAAAANAAQAAQAAAAAAAAAOAAQAAQAAAAAAAAAPAAQAAQAAAAAAAAAQAAQAAQAAAAAAAAAQAAMAAQAAAAAAAAARAAMAAQAAAAAAAAARAAQAAQAAAAAAAAAPAAMAAQAAAAAAAAAOAAMAAQAAAAAAAAANAAMAAQAAAAAAAAAMAAMAAQAAAAAAAAALAAMAAQAAAAAAAAAKAAMAAQAAAAAAAAAJAAMAAQAAAAAAAAAIAAMAAQAAAAAAAAAHAAMAAQAAAAAAAAAGAAMAAQAAAAAAAAAFAAMAAQAAAAAAAAAEAAMAAQAAAAAAAAADAAMAAQAAAAAAAAACAAMAAQAAAAAAAAABAAMAAQAAAAAAAAABAAQAAQAAAAAAAAABAAIAAQAAAAAAAAACAAIAAQAAAAAAAAADAAIAAQAAAAAAAAAEAAIAAQAAAAAAAAAFAAIAAQAAAAAAAAAGAAIAAQAAAAAAAAAHAAIAAQAAAAAAAAAIAAIAAQAAAAAAAAAJAAIAAQAAAAAAAAAKAAIAAQAAAAAAAAALAAIAAQAAAAAAAAAMAAIAAQAAAAAAAAANAAIAAQAAAAAAAAAOAAIAAQAAAAAAAAAPAAIAAQAAAAAAAAAQAAIAAQAAAAAAAAARAAIAAQAAAAAAAAAAAAAAAgAAAAAAAAAAAAEAAgAAAAAAAAABAAEAAgAAAAAAAAACAAAAAgAAAAAAAAACAAEAAgAAAAAAAAADAAAAAgAAAAAAAAADAAEAAgAAAAAAAAAEAAAAAgAAAAAAAAAFAAAAAgAAAAAAAAAFAAEAAgAAAAAAAAAEAAEAAgAAAAAAAAAGAAEAAgAAAAAAAAAHAAEAAgAAAAAAAAAGAAAAAgAAAAAAAAAHAAAAAgAAAAAAAAAIAAAAAgAAAAAAAAAJAAAAAgAAAAAAAAAKAAAAAgAAAAAAAAALAAAAAgAAAAAAAAAMAAAAAgAAAAAAAAANAAAAAgAAAAAAAAAOAAAAAgAAAAAAAAAPAAAAAgAAAAAAAAAQAAAAAgAAAAAAAAARAAAAAgAAAAAAAAARAAEAAgAAAAAAAAAQAAEAAgAAAAAAAAAPAAEAAgAAAAAAAAAOAAEAAgAAAAAAAAANAAEAAgAAAAAAAAAMAAEAAgAAAAAAAAALAAEAAgAAAAAAAAAKAAEAAgAAAAAAAAAJAAEAAgAAAAAAAAAIAAEAAgAAAAAAAAABAAAAAgAAAAAAAAA=")
+tile_set = SubResource("TileSet_04g2k")
+collision_enabled = false
+
+[node name="RobberPath" type="Path2D" parent="." unique_id=2066577538]
+curve = SubResource("Curve2D_tgtrw")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="RobberPath" unique_id=671927116]
+position = Vector2(151, 210)
+rotation = -0.006880625
+rotates = false
+
+[node name="CharacterBody2D" parent="RobberPath/PathFollow2D" unique_id=535208851 instance=ExtResource("2_vhh4d")]
+position = Vector2(-9.536743e-07, -3.4291297e-06)
+rotation = 0.0068806247
+
+[node name="speaker" type="Sprite2D" parent="." unique_id=35046516]
+position = Vector2(27, 345)
+scale = Vector2(0.25369456, 0.25369456)
+texture = ExtResource("5_f02tp")
+
+[node name="GuardPath" type="Path2D" parent="." unique_id=1391061487]
+curve = SubResource("Curve2D_xwjtr")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="GuardPath" unique_id=2092873156]
+position = Vector2(292.21506, 414)
+rotation = -0.025151927
+progress = 660.209
+rotates = false
+
+[node name="CharacterBody2D" parent="GuardPath/PathFollow2D" unique_id=122414316 instance=ExtResource("8_xwjtr")]
+unique_name_in_owner = true
+position = Vector2(0.99965286, 0.025156975)
+rotation = 0.025151927
+scale = Vector2(1.0000001, 1.0000001)
+motion_mode = 1
+distraction_pos = Vector2(27, 345)
+
+[node name="Sprite2D2" parent="GuardPath/PathFollow2D/CharacterBody2D" unique_id=1629825642 instance=ExtResource("9_0i0an")]
+position = Vector2(23.00006, 6.999999)
+
+[node name="PathFollow2D2" type="PathFollow2D" parent="GuardPath" unique_id=1274462551]
+position = Vector2(792, 287)
+rotation = -0.025151927
+rotates = false
+
+[node name="Point" type="Node2D" parent="GuardPath/PathFollow2D2" unique_id=1936661410]
+script = ExtResource("10_o4xkr")
+
+[node name="Sprite2D" type="Sprite2D" parent="GuardPath/PathFollow2D2/Point" unique_id=497204872]
+visible = false
+texture = ExtResource("11_ync5r")
+
+[node name="LaserEmitterSprite" type="Sprite2D" parent="." unique_id=1210097872]
+position = Vector2(838, 97)
+texture = ExtResource("12_22tiy")
+
+[node name="Sprite2D" type="Sprite2D" parent="LaserEmitterSprite" unique_id=1093762237]
+position = Vector2(0, 192)
+scale = Vector2(1, 1.4400024)
+texture = ExtResource("13_agtwy")
+
+[node name="Area2D" type="Area2D" parent="LaserEmitterSprite" unique_id=1546423621]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LaserEmitterSprite/Area2D" unique_id=517689470]
+position = Vector2(0, 191)
+shape = SubResource("RectangleShape2D_ev4ha")
+
+[node name="ElectricalBoxSprite" type="Sprite2D" parent="." unique_id=792499546]
+position = Vector2(583, 79)
+texture = ExtResource("14_ev4ha")
+vframes = 2
+frame = 1
+
+[node name="Area2D" type="Area2D" parent="ElectricalBoxSprite" unique_id=1937793915]
+position = Vector2(1, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ElectricalBoxSprite/Area2D" unique_id=778490679]
+position = Vector2(3, 66)
+shape = SubResource("RectangleShape2D_fpffr")
+
+[node name="Control" parent="." unique_id=1371280172 instance=ExtResource("4_tgtrw")]
+light_mask = 16
+
+[node name="GameOverBackground" type="ColorRect" parent="Control" unique_id=39936427]
+visible = false
+layout_mode = 0
+offset_left = 403.0
+offset_top = 229.0
+offset_right = 443.0
+offset_bottom = 269.0
+scale = Vector2(11.528375, 4.161928)
+color = Color(0.0657586, 0.21310496, 0.23220089, 1)
+
+[node name="GameOverScreen" type="VBoxContainer" parent="Control" unique_id=565013321]
+visible = false
+custom_minimum_size = Vector2(300, 150)
+layout_mode = 0
+offset_left = 429.0
+offset_top = 239.0
+offset_right = 833.0
+offset_bottom = 389.0
+alignment = 1
+
+[node name="Label" type="Label" parent="Control/GameOverScreen" unique_id=482627730]
+layout_mode = 2
+text = "Hey! Stop that! Get out of here before I call the cops!"
+label_settings = SubResource("LabelSettings_isful")
+horizontal_alignment = 1
+
+[node name="RestartButton" type="Button" parent="Control/GameOverScreen" unique_id=583024841]
+layout_mode = 2
+text = "Restart"
+
+[node name="GameWonScreen" type="VBoxContainer" parent="Control" unique_id=1406823451]
+visible = false
+custom_minimum_size = Vector2(300, 150)
+layout_mode = 0
+offset_left = 429.0
+offset_top = 239.0
+offset_right = 833.0
+offset_bottom = 389.0
+alignment = 1
+
+[node name="Label" type="Label" parent="Control/GameWonScreen" unique_id=343884682]
+layout_mode = 2
+text = "You win!"
+label_settings = SubResource("LabelSettings_fpffr")
+horizontal_alignment = 1
+
+[node name="RestartButton" type="Button" parent="Control/GameWonScreen" unique_id=1576090820]
+layout_mode = 2
+text = "Restart"
+
+[node name="VaseDisplay" type="AnimatedSprite2D" parent="." unique_id=357318310]
+position = Vector2(947, 172)
+sprite_frames = SubResource("SpriteFrames_cg7th")
+animation = &"break"
+
+[node name="Vase" type="Sprite2D" parent="VaseDisplay" unique_id=182562205]
+texture = ExtResource("15_isful")
+
+[node name="VaseArea" type="Area2D" parent="VaseDisplay" unique_id=1113493814]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="VaseDisplay/VaseArea" unique_id=1185118050]
+position = Vector2(-7, 0)
+shape = SubResource("CircleShape2D_vqwgl")
+
+[node name="windows" type="Node" parent="." unique_id=1110705220]
+
+[node name="Window" parent="." unique_id=430038394 instance=ExtResource("17_fpffr")]
+position = Vector2(256, 60)
+scale = Vector2(0.9833804, 1)
+
+[node name="Window2" parent="." unique_id=1832339611 instance=ExtResource("17_fpffr")]
+position = Vector2(454, 60)
+scale = Vector2(0.9833804, 1)
+
+[node name="Window3" parent="." unique_id=2137208381 instance=ExtResource("17_fpffr")]
+position = Vector2(739, 60)
+scale = Vector2(0.9833804, 1)
+
+[node name="Window4" parent="." unique_id=1044651035 instance=ExtResource("17_fpffr")]
+position = Vector2(937, 60)
+scale = Vector2(0.9833804, 1)
+
+[connection signal="body_entered" from="GuardPath/PathFollow2D/CharacterBody2D/Sprite2D2" to="." method="_on_sprite_2d_2_body_entered"]
+[connection signal="body_exited" from="GuardPath/PathFollow2D/CharacterBody2D/Sprite2D2" to="." method="_on_sprite_2d_2_body_exited"]
+[connection signal="body_entered" from="ElectricalBoxSprite/Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="ElectricalBoxSprite/Area2D" to="." method="_on_area_2d_body_exited"]
+[connection signal="button_down" from="Control/Button" to="." method="_on_button_button_down"]
+[connection signal="button_down" from="Control/Button" to="GuardPath/PathFollow2D/CharacterBody2D" method="_on_button_button_down"]
+[connection signal="button_down" from="Control/Button" to="GuardPath/PathFollow2D/CharacterBody2D/Sprite2D2" method="_on_button_button_down"]
+[connection signal="button_up" from="Control/Button" to="." method="_on_button_button_up"]
+[connection signal="button_up" from="Control/Button" to="GuardPath/PathFollow2D/CharacterBody2D" method="_on_button_button_up"]
+[connection signal="button_up" from="Control/Button" to="GuardPath/PathFollow2D/CharacterBody2D/Sprite2D2" method="_on_button_button_up"]
+[connection signal="pressed" from="Control/GameOverScreen/RestartButton" to="." method="_on_restart_button_pressed"]
+[connection signal="pressed" from="Control/GameWonScreen/RestartButton" to="." method="_on_restart_button_pressed"]
+[connection signal="body_entered" from="VaseDisplay/VaseArea" to="." method="_on_vase_area_body_entered"]
+[connection signal="body_entered" from="VaseDisplay/VaseArea" to="RobberPath/PathFollow2D/CharacterBody2D" method="_on_vase_area_body_entered"]
+
+[editable path="Control"]

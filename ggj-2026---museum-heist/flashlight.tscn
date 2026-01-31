@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bexio4fgyakna"]
+
+[ext_resource type="Texture2D" uid="uid://c8n1gvjvq6xwn" path="res://flashlight.png" id="1_h3kvc"]
+[ext_resource type="Script" uid="uid://cg43dywiefo4w" path="res://flashlight.gd" id="2_btnnp"]
+[ext_resource type="Texture2D" uid="uid://bf856oer81d3e" path="res://light_big.png" id="3_wm4p2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wm4p2"]
+size = Vector2(258, 138)
+
+[node name="DetectionArea" type="Area2D" unique_id=439813194]
+script = ExtResource("2_btnnp")
+
+[node name="DetectionAreaCollider" type="CollisionShape2D" parent="." unique_id=1780308259]
+position = Vector2(136, 0)
+shape = SubResource("RectangleShape2D_wm4p2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1629825642]
+texture = ExtResource("1_h3kvc")
+
+[node name="PointLight2D" type="PointLight2D" parent="Sprite2D" unique_id=571404398]
+position = Vector2(140, -1)
+scale = Vector2(0.3166667, 0.31666666)
+texture = ExtResource("3_wm4p2")
